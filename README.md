@@ -1,47 +1,43 @@
-# Teddy Alston
+# Teddy Alston — Operator-Grade Systems Engineer
 
-Builder/operator focused on practical AI systems, small-business revenue tooling, product prototypes, and delivery workflows that can be tested, shipped, and explained.
+I build systems that earn autonomy with receipts: explicit state machines, privacy boundaries, evidence trails, human override paths, and kill switches.
 
-Portfolio: [teddyalston.com](https://teddyalston.com)
+Portfolio: [teddyalston.com](https://teddyalston.com) · [@_teddymagic](https://x.com/_teddymagic)
 
-## What this GitHub is for
+---
 
-This account is organized as a proof-of-work layer for the portfolio site.
-
-- Public repos are for inspectable sites, demos, and portfolio surfaces.
-- Private repos hold active product work, client-sensitive experiments, and source that is better shown as case studies.
-- Forks are upstream references, experiments, or dependency research, not the main portfolio signal.
-
-## Public work
+## Inspectable Systems
 
 | Project | What it shows |
 | --- | --- |
-| [TraceReady](https://github.com/imperator-clawdius/traceready) | Public farm-file cleanup product for coffee/cocoa traceability handoff packs. |
-| [teddyalston.com catalog](https://teddyalston.com/catalog.html) | Prioritized public-safe catalog of GitHub and local project work. |
-| [teddyalston-cv](https://github.com/imperator-clawdius/teddyalston-cv) | GitHub Pages portfolio and CV site published at `teddyalston.com`. |
-| [launchdesk](https://github.com/imperator-clawdius/launchdesk) | Free, open-source, MIT-licensed GitHub service for turning small-service ideas into revenue systems. |
-| [getpocketdungeon.com](https://github.com/imperator-clawdius/getpocketdungeon.com) | Public website for Pocket Dungeon, an AI-assisted tabletop RPG companion under construction. |
-| [FrequencyThreadsCo](https://www.etsy.com/shop/FrequencyThreadsCo) | Non-GitHub Etsy storefront and print-on-demand commerce case study. |
+| [Daybreak](https://github.com/imperator-clawdius/daybreak) | Invariant-driven local desktop architecture. Renderer/main-process distrust, fail-closed IPC, persistence recovery, hostile-path smoke tests, release gating. |
+| [Backstop Proof](https://github.com/imperator-clawdius/backstop-proof) | Commerce integration, integrity-checked evidence, multitenant storage, audit trail, and merchant review workflow. Shopify-backed, local/S3 abstraction. |
+| [TraceReady](https://github.com/imperator-clawdius/traceready) | Messy-domain normalization and privacy-preserving delivery. Typed CSV/GeoJSON/KML pipeline, browser-side raw data, deterministic ZIP artifacts. |
 
-## Case-study work
+## Agent & Workflow Architecture
 
-These repositories and operating assets are intentionally handled at case-study level when source access is not appropriate:
+| Project | What it shows |
+| --- | --- |
+| [Trident Protocol](https://github.com/imperator-clawdius/trident-protocol) | Bounded multi-agent operations: model routing under memory ceilings, PII isolation, scoped tool authority, independent watchdog placement, autonomy gates. Production since early 2026. |
+| [Argos Vendor Command](https://github.com/imperator-clawdius/argos-vendor-command) | State-machine-governed agent workflow: no-ambient-authority boundary, dual-specialist requirement, explicit transitions, missing-evidence discipline, hard stops. |
 
-- SuiteScrape: AI web intelligence and scraping SaaS workspace.
-- NightAnchor: native iOS Screen Time sleep enforcement app.
-- Pocket Dungeon: Android app, backend, provider routing, and content pipeline.
-- Helm AI Receptionist: local-business intake, calls, booking, and automation.
-- FrequencyThreadsCo: Etsy marketplace positioning, listing workflow, brand operations, and public-safe growth loops.
-- PactLock: Windows tester package for a focus-lock product experiment.
-- PayPrompt: mobile/payment prompt workflow and Android release prep.
-- TeachBridge: education product and local verification cockpit.
-- Haven Cove: Expo, Next.js, Supabase, and shared TypeScript monorepo.
-- Argos Vendor Command: agentic vendor onboarding and third-party risk workflow.
-- BurnWatch: wildfire and severe-weather intelligence prototype.
-- Monster Trail Modern HD: private Android game launch kit.
-- Jarvis Onshape MCP: CAD automation, FeatureScript, and parametric iteration.
-- Project Medusa and Trireme: private agent registry/control-plane and multi-agent coordination work, represented only at public-safe case-study level.
+## Engineering Tooling
 
-## Current profile hygiene
+| Project | What it shows |
+| --- | --- |
+| [Eidetic Documentation Language](https://github.com/imperator-clawdius/eidetic-doc-lang) | Controlled-language protocol and validator for AI-generated technical documentation. Sentence-length, passive-voice, banned-opener, and claim detection. MIT. |
 
-Pinned repositories should stay limited to original public work. Private repos should be represented through `teddyalston.com` case studies, not by exposing unfinished source.
+## Product Experiments
+
+| Project | What it shows |
+| --- | --- |
+| [LaunchDesk](https://github.com/imperator-clawdius/launchdesk) | Evolutionary architecture and scope discipline — dependency injection, atomic persistence, operator auth, Postgres migration seam. Deliberately small MVP. |
+
+## Product Surfaces
+
+[teddyalston.com](https://teddyalston.com) — Portfolio and CV published via GitHub Pages.
+[getpocketdungeon.com](https://getpocketdungeon.com) — Public surface for Pocket Dungeon RPG companion (application architecture is private).
+
+---
+
+*A coherent portfolio of bounded, auditable, operator-grade systems.*
